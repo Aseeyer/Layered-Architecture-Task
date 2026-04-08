@@ -1,0 +1,12 @@
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/TodoApplication.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/controller/TodoController.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/dto/TodoRequest.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/dto/TodoResponse.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/exception/ErrorResponse.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/exception/GlobalExceptionHandler.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/exception/TodoNotFoundException.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/model/Priority.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/model/Todo.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/repository/TodoRepository.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/service/TodoService.java
+/Users/gabrielezenwankwo/Documents/task/src/main/java/com/todo/app/service/impl/TodoServiceImpl.java
